@@ -1,0 +1,26 @@
+# Data files (too large for GitHub)
+*.csv
+!comprehensive_mental_health_data_*.csv
+!economic_burden_analysis_*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Backup files
+backup_*/
+*.log
+
+# Large data files
+mental_health_posts_*.csv
+reddit_mental_health_*.csv
+combined_mental_health_data_*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
